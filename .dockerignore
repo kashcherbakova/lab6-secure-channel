@@ -1,0 +1,6 @@
+.git
+.github
+tests
+client
+__pycache__
+.pytest_cache
